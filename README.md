@@ -34,7 +34,7 @@ The tailoring benches get a **recycle eltex apparel** bill. It takes an eltex sh
 robe, cape or mask and returns half of the materials it was made from (configurable; fractions are
 rounded randomly, so a shirt gives 1 eltex half of the time).
 
-### Psycast balance
+### Psycast balance (configurable)
 
 - **Word of animals** cast on an animal that belongs to another faction is a hostile action: that
   faction loses goodwill with you (-30 by default, configurable), whether the animal is tamed,

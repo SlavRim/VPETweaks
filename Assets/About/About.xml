@@ -55,7 +55,7 @@ Eltex weapons can be smelted at an electric smelter and return <b>half of their 
 <b>Recycling eltex apparel</b>
 The tailoring benches get a <b>recycle eltex apparel</b> bill. It takes an eltex shirt, vest, robe, cape or mask and returns half of the materials it was made from (configurable; fractions are rounded randomly, so a shirt gives 1 eltex half of the time).
 
-<b>Psycast balance</b>
+<b>Psycast balance (configurable)</b>
 • <b>Word of animals</b> cast on an animal that belongs to another faction is a hostile action: that faction loses goodwill with you (-30 by default, configurable), whether the animal is tamed, calmed or turns manhunter. Its traders on the map also leave. If you do it to that faction again, it turns hostile and its traders attack. Once the traders have left, the faction forgives the offense, so you can try again after you have regained its goodwill.
 • Colonists ordered to <b>tame</b> an animal cast <b>word of animals</b> on it instead, when they know the psycast and can cast it. As usual, a failed cast can turn the animal manhunter.
 • <b>Mind control</b> on a member of another faction is a hostile action: that faction loses goodwill with you (-30), its traders on the map leave (or attack, if you keep doing it), and its bestowing ceremonies are cancelled and the title denied. By default the favor that earned it is lost too, so the ceremony is not offered again (configurable).
