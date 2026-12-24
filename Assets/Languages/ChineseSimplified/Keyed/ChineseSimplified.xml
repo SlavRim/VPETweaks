@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<SmeltYield>熔炼艾尔泰克斯武器返还的艾尔泰克斯</SmeltYield>
+	<RecycleYield>回收艾尔泰克斯服装返还的材料</RecycleYield>
+	<AllowPsyringSelfEmbed>允许将“制作灵能戒指”嵌入灵能戒指</AllowPsyringSelfEmbed>
+	<AllowPsyringSelfEmbedTip>关闭时，“制作灵能戒指”不会作为可存入灵能戒指的灵能技能出现。</AllowPsyringSelfEmbedTip>
+	<ResurrectPsychosis>复活总是引发复活精神病</ResurrectPsychosis>
+	<ResurrectPsychosisTip>开启时，复活精神病只能通过健康交换转移来治愈，物品无法治愈。</ResurrectPsychosisTip>
+	<AnimalTimeReversal>时间逆转可以以动物为目标</AnimalTimeReversal>
+	<AnimalTimeReversalTip>开启时，时间逆转灵能（年龄逆转）也可对动物施放。年龄不满十岁的动物会变成一岁。</AnimalTimeReversalTip>
+	<TameWithWordOfAnimals>尽可能用动物之语驯服</TameWithWordOfAnimals>
+	<TameWithWordOfAnimalsTip>开启时，被指派驯服动物的殖民者若掌握并能施放“动物之语”灵能，就会改为对其施放。失败时可能使动物变为狂暴。</TameWithWordOfAnimalsTip>
+	<WordOfAnimalsHostile>对派系动物使用动物之语会损失好感</WordOfAnimalsHostile>
+	<WordOfAnimalsHostileTip>开启时，对其他派系的动物施放动物之语会降低与该派系的好感（可配置，默认 -30），并使其在地图上的商人离开。再次施放会使该派系敌对，其商人将发起攻击。关闭时无代价。</WordOfAnimalsHostileTip>
+	<WordOfAnimalsGoodwill>对派系动物使用动物之语所损失的好感</WordOfAnimalsGoodwill>
+	<TradersLeave>你对{0}的动物使用了动物之语，他们的商人正在离开。</TradersLeave>
+	<TradersAttack>你再次对{0}的动物使用了动物之语，他们的商人变得敌对并发起攻击！</TradersAttack>
+	<MindControlHostile>对派系成员使用精神控制会损失好感度</MindControlHostile>
+	<MindControlHostileTip>开启时，对其他派系成员使用精神控制会降低与该派系的好感度（-30）。其在地图上的商人会离开，再次这样做会使该派系敌对，商人会发起攻击。其册封仪式将被取消，头衔将被拒绝授予。</MindControlHostileTip>
+	<MindControlDenyTitle>永久拒绝头衔</MindControlDenyTitle>
+	<MindControlDenyTitleTip>开启时，因精神控制被取消的册封仪式还会收回获得头衔所需的声望，因此不会再次提供。关闭时，仪式可以重试。</MindControlDenyTitleTip>
+	<TradersLeaveMindControl>你对 {0} 的人使用了精神控制，他们的商人正在离开。</TradersLeaveMindControl>
+	<TradersAttackMindControl>你再次对 {0} 的人使用了精神控制，他们的商人变得敌对并发起攻击！</TradersAttackMindControl>
+	<BestowingDenied>你对 {0} 的人使用了精神控制，其册封仪式被取消。使者离开，头衔被拒绝授予。</BestowingDenied>
+	<ResetToDefaults>恢复默认设置</ResetToDefaults>
+</LanguageData>

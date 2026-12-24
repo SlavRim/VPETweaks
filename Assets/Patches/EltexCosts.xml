@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+	<!--
+		Royalty's eltex gear has no cost list, so it gives nothing back when smelted or recycled.
+		Vanilla Psycasts Expanded crafts it from VPE_Eltex with separate recipes; the cost lists
+		below match those recipes, with hyperweave instead of any textile for the clothes.
+	-->
+
+	<!-- ============================== Weapons ============================== -->
+
+	<!-- Eltex staff: smeltable, returns half of its eltex (plasteel comes back at the usual 25%). -->
+	<Operation Class="PatchOperationRemove">
+		<success>Always</success>
+		<xpath>Defs/ThingDef[defName="MeleeWeapon_PsyfocusStaff"]/costList</xpath>
+	</Operation>
+	<Operation Class="PatchOperationRemove">
+		<success>Always</success>
+		<xpath>Defs/ThingDef[defName="MeleeWeapon_PsyfocusStaff"]/smeltable</xpath>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="MeleeWeapon_PsyfocusStaff"]</xpath>
+		<value>
+			<smeltable>true</smeltable>
+			<costList>
+				<Plasteel>35</Plasteel>
+				<VPE_Eltex>8</VPE_Eltex>
+			</costList>
+			<smeltProducts>
+				<VPE_Eltex>4</VPE_Eltex>
+			</smeltProducts>
+		</value>
+	</Operation>
+
+	<!-- VPE eltex dagger, mace and sword (4 eltex each): smelting returns 2 eltex. -->
+	<Operation Class="PatchOperationRemove">
+		<success>Always</success>
+		<xpath>Defs/ThingDef[defName="VPE_MeleeWeapon_EltexDagger" or defName="VPE_MeleeWeapon_EltexMace" or defName="VPE_MeleeWeapon_EltexSword"]/smeltProducts</xpath>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="VPE_MeleeWeapon_EltexDagger" or defName="VPE_MeleeWeapon_EltexMace" or defName="VPE_MeleeWeapon_EltexSword"]</xpath>
+		<value>
+			<smeltProducts>
+				<VPE_Eltex>2</VPE_Eltex>
+			</smeltProducts>
+		</value>
+	</Operation>
+
+	<!-- ============================== Headgear ============================== -->
+
+	<Operation Class="PatchOperationRemove">
+		<success>Always</success>
+		<xpath>Defs/ThingDef[defName="Apparel_PsyfocusHelmet" or defName="Apparel_EltexSkullcap"]/costList</xpath>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="Apparel_PsyfocusHelmet"]</xpath>
+		<value>
+			<costList>
+				<Steel>40</Steel>
+				<Plasteel>10</Plasteel>
+				<VPE_Eltex>3</VPE_Eltex>
+			</costList>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="Apparel_EltexSkullcap"]</xpath>
+		<value>
+			<costList>
+				<Steel>15</Steel>
+				<VPE_Eltex>8</VPE_Eltex>
+			</costList>
+		</value>
+	</Operation>
+
+	<!-- ============================== Clothes ============================== -->
+
+	<Operation Class="PatchOperationRemove">
+		<success>Always</success>
+		<xpath>Defs/ThingDef[defName="Apparel_PsyfocusShirt" or defName="Apparel_PsyfocusVest" or defName="Apparel_PsyfocusRobe" or defName="VPE_Apparel_EltexCape"]/costList</xpath>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="Apparel_PsyfocusShirt"]</xpath>
+		<value>
+			<costList>
+				<Hyperweave>25</Hyperweave>
+				<VPE_Eltex>1</VPE_Eltex>
+			</costList>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="Apparel_PsyfocusVest"]</xpath>
+		<value>
+			<costList>
+				<Hyperweave>30</Hyperweave>
+				<VPE_Eltex>3</VPE_Eltex>
+			</costList>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="Apparel_PsyfocusRobe"]</xpath>
+		<value>
+			<costList>
+				<Hyperweave>50</Hyperweave>
+				<VPE_Eltex>4</VPE_Eltex>
+			</costList>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="VPE_Apparel_EltexCape"]</xpath>
+		<value>
+			<costList>
+				<Hyperweave>40</Hyperweave>
+				<VPE_Eltex>4</VPE_Eltex>
+			</costList>
+		</value>
+	</Operation>
+
+	<!-- VPE's recipes for the clothes take hyperweave instead of any textile. -->
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/RecipeDef[defName="VPE_Make_EltexShirt"]/ingredients/li[filter/categories/li="Textiles"]</xpath>
+		<value>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Hyperweave</li>
+					</thingDefs>
+				</filter>
+				<count>25</count>
+			</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/RecipeDef[defName="VPE_Make_EltexVest"]/ingredients/li[filter/categories/li="Textiles"]</xpath>
+		<value>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Hyperweave</li>
+					</thingDefs>
+				</filter>
+				<count>30</count>
+			</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/RecipeDef[defName="VPE_Make_EltexRobe"]/ingredients/li[filter/categories/li="Textiles"]</xpath>
+		<value>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Hyperweave</li>
+					</thingDefs>
+				</filter>
+				<count>50</count>
+			</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/RecipeDef[defName="VPE_Make_EltexCape"]/ingredients/li[filter/categories/li="Textiles"]</xpath>
+		<value>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Hyperweave</li>
+					</thingDefs>
+				</filter>
+				<count>40</count>
+			</li>
+		</value>
+	</Operation>
+
+</Patch>

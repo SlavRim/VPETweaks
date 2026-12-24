@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<SmeltYield>Eltex-Ausbeute beim Einschmelzen von Eltex-Waffen</SmeltYield>
+	<RecycleYield>Materialausbeute beim Recyceln von Eltex-Kleidung</RecycleYield>
+	<AllowPsyringSelfEmbed>Psyring-Erschaffung in einem Psyring erlauben</AllowPsyringSelfEmbed>
+	<AllowPsyringSelfEmbedTip>Wenn aus, wird „Psyring erschaffen“ nicht als im Psyring gespeicherter Psycast angeboten.</AllowPsyringSelfEmbedTip>
+	<ResurrectPsychosis>Wiederbelebung verursacht immer Wiederbelebungspsychose</ResurrectPsychosis>
+	<ResurrectPsychosisTip>Wenn an, kann die Wiederbelebungspsychose nur durch Übertragung mit Gesundheitstausch geheilt werden, nicht durch Gegenstände.</ResurrectPsychosisTip>
+	<AnimalTimeReversal>Zeitumkehr kann Tiere als Ziel haben</AnimalTimeReversal>
+	<AnimalTimeReversalTip>Wenn an, kann der Psycast Zeitumkehr (Altersumkehr) auch auf Tiere gewirkt werden. Ein Tier unter zehn Jahren wird ein Jahr alt.</AnimalTimeReversalTip>
+	<TameWithWordOfAnimals>Wenn möglich mit Wort der Tiere zähmen</TameWithWordOfAnimals>
+	<TameWithWordOfAnimalsTip>Wenn an, wirkt ein Kolonist, der ein Tier zähmen soll, stattdessen Wort der Tiere darauf, falls er den Psycast kennt und wirken kann. Bei einem Fehlschlag kann das Tier wütend werden.</TameWithWordOfAnimalsTip>
+	<WordOfAnimalsHostile>Wort der Tiere auf Tiere von Fraktionen kostet Wohlwollen</WordOfAnimalsHostile>
+	<WordOfAnimalsHostileTip>Wenn an, kostet das Wirken von Wort der Tiere auf ein Tier einer anderen Fraktion Wohlwollen bei dieser Fraktion (einstellbar, Standard -30) und ihre Händler auf der Karte ziehen ab. Wiederholung macht die Fraktion feindlich und ihre Händler greifen an. Wenn aus, ist es kostenlos.</WordOfAnimalsHostileTip>
+	<WordOfAnimalsGoodwill>Wohlwollensverlust durch Wort der Tiere auf Tiere von Fraktionen</WordOfAnimalsGoodwill>
+	<TradersLeave>Die Händler von {0} ziehen ab, weil du Wort der Tiere auf ihre Tiere gewirkt hast.</TradersLeave>
+	<TradersAttack>Die Händler von {0} werden feindselig und greifen an, weil du erneut Wort der Tiere auf ihre Tiere gewirkt hast!</TradersAttack>
+	<MindControlHostile>Gedankenkontrolle an Fraktionsmitgliedern kostet Wohlwollen</MindControlHostile>
+	<MindControlHostileTip>Wenn an, kostet Gedankenkontrolle an einem Mitglied einer anderen Fraktion Wohlwollen bei ihr (-30). Ihre Händler auf der Karte verlassen sie, bei Wiederholung wird die Fraktion feindlich und ihre Händler greifen an. Ihre Verleihungszeremonien werden abgebrochen und der Titel wird verweigert.</MindControlHostileTip>
+	<MindControlDenyTitle>Titel endgültig verweigern</MindControlDenyTitle>
+	<MindControlDenyTitleTip>Wenn an, nimmt eine durch Gedankenkontrolle abgebrochene Verleihungszeremonie auch die Gunst weg, die den Titel eingebracht hat, sodass sie nicht erneut angeboten wird. Wenn aus, kann die Zeremonie wiederholt werden.</MindControlDenyTitleTip>
+	<TradersLeaveMindControl>Die Händler von {0} verlassen die Karte, nachdem du Gedankenkontrolle an einem der Ihren eingesetzt hast.</TradersLeaveMindControl>
+	<TradersAttackMindControl>Die Händler von {0} werden feindlich und greifen an, nachdem du erneut Gedankenkontrolle an den Ihren eingesetzt hast!</TradersAttackMindControl>
+	<BestowingDenied>Die Verleihungszeremonie von {0} wird abgebrochen, nachdem du Gedankenkontrolle an einem der Ihren eingesetzt hast. Die Gesandten gehen und der Titel wird verweigert.</BestowingDenied>
+	<ResetToDefaults>Auf Standard zurücksetzen</ResetToDefaults>
+</LanguageData>

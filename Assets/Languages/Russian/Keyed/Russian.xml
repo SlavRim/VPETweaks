@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<SmeltYield>Возврат элтекса при переплавке элтексового оружия</SmeltYield>
+	<RecycleYield>Возврат материалов при переработке элтексовой одежды</RecycleYield>
+	<AllowPsyringSelfEmbed>Разрешить вставлять создание псикольца в псикольцо</AllowPsyringSelfEmbed>
+	<AllowPsyringSelfEmbedTip>Если выключено, создание псикольца нельзя выбрать как псикаст, хранимый в псикольце.</AllowPsyringSelfEmbedTip>
+	<ResurrectPsychosis>Воскрешение всегда вызывает психоз воскрешения</ResurrectPsychosis>
+	<ResurrectPsychosisTip>Если включено, психоз воскрешения лечится только переносом с помощью обмена здоровьем, но не предметами.</ResurrectPsychosisTip>
+	<AnimalTimeReversal>Обращение времени может действовать на животных</AnimalTimeReversal>
+	<AnimalTimeReversalTip>Если включено, псикаст обращения времени (омоложения) можно применять и к животным. Животное младше десяти лет становится годовалым.</AnimalTimeReversalTip>
+	<TameWithWordOfAnimals>Приручать словом животных, когда возможно</TameWithWordOfAnimals>
+	<TameWithWordOfAnimalsTip>Если включено, колонист, которому поручено приручить животное, применяет к нему «слово животных», если знает этот псикаст и может его использовать. При неудаче животное может стать бешеным.</TameWithWordOfAnimalsTip>
+	<WordOfAnimalsHostile>Слово животных на животных фракций ухудшает отношения</WordOfAnimalsHostile>
+	<WordOfAnimalsHostileTip>Если включено, применение слова животных на животном другой фракции снижает отношения с ней (настраивается, по умолчанию -30), и её торговцы на карте уходят. Повторное применение делает фракцию враждебной, и её торговцы нападают. Если выключено, это бесплатно.</WordOfAnimalsHostileTip>
+	<WordOfAnimalsGoodwill>Потеря отношений за слово животных на животных фракции</WordOfAnimalsGoodwill>
+	<TradersLeave>Торговцы фракции {0} уходят: вы применили слово животных на их животных.</TradersLeave>
+	<TradersAttack>Торговцы фракции {0} становятся враждебными и нападают: вы снова применили слово животных на их животных!</TradersAttack>
+	<MindControlHostile>Контроль разума над членами фракции снижает отношения</MindControlHostile>
+	<MindControlHostileTip>Если включено, контроль разума над членом другой фракции портит отношения с ней (-30). Её торговцы на карте уходят, а при повторе фракция становится враждебной, и торговцы нападают. Её церемонии возведения в титул отменяются, а титул не присваивается.</MindControlHostileTip>
+	<MindControlDenyTitle>Навсегда отказать в титуле</MindControlDenyTitle>
+	<MindControlDenyTitleTip>Если включено, церемония возведения в титул, отменённая из-за контроля разума, также отнимает благосклонность, заработанную на титул, и не предлагается снова. Если выключено, церемонию можно повторить.</MindControlDenyTitleTip>
+	<TradersLeaveMindControl>Торговцы фракции {0} уходят после того, как вы применили контроль разума к одному из них.</TradersLeaveMindControl>
+	<TradersAttackMindControl>Торговцы фракции {0} становятся враждебными и нападают после повторного применения контроля разума к их людям!</TradersAttackMindControl>
+	<BestowingDenied>Церемония возведения в титул от фракции {0} отменена после того, как вы применили контроль разума к одному из них. Посланники уходят, а титул не присваивается.</BestowingDenied>
+	<ResetToDefaults>Сбросить по умолчанию</ResetToDefaults>
+</LanguageData>

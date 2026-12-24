@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<SmeltYield>Eltex ottenuto fondendo armi in eltex</SmeltYield>
+	<RecycleYield>Materiali ottenuti riciclando abiti in eltex</RecycleYield>
+	<AllowPsyringSelfEmbed>Consenti di incorporare «crea psianello» in un psianello</AllowPsyringSelfEmbed>
+	<AllowPsyringSelfEmbedTip>Se disattivato, «crea psianello» non viene proposto come psicasto memorizzato in un psianello.</AllowPsyringSelfEmbedTip>
+	<ResurrectPsychosis>La resurrezione causa sempre la psicosi da resurrezione</ResurrectPsychosis>
+	<ResurrectPsychosisTip>Se attivo, la psicosi da resurrezione può essere curata solo trasferendola con lo scambio di salute, non con oggetti.</ResurrectPsychosisTip>
+	<AnimalTimeReversal>L’inversione del tempo può avere come bersaglio gli animali</AnimalTimeReversal>
+	<AnimalTimeReversalTip>Se attivo, il psicopotere di inversione del tempo (inversione dell’età) può essere lanciato anche sugli animali. Un animale di meno di dieci anni torna a un anno.</AnimalTimeReversalTip>
+	<TameWithWordOfAnimals>Addomestica con parola degli animali se possibile</TameWithWordOfAnimals>
+	<TameWithWordOfAnimalsTip>Se attivo, un colono incaricato di addomesticare un animale lancia invece la parola degli animali su di esso, se conosce il psicopotere e può lanciarlo. In caso di fallimento l’animale può diventare furioso.</TameWithWordOfAnimalsTip>
+	<WordOfAnimalsHostile>Parola degli animali su animali di fazione costa benevolenza</WordOfAnimalsHostile>
+	<WordOfAnimalsHostileTip>Se attivo, lanciare Parola degli animali su un animale di un'altra fazione costa benevolenza con essa (configurabile, -30 predefinito) e i suoi mercanti sulla mappa se ne vanno. Ripeterlo rende la fazione ostile e i suoi mercanti attaccano. Se disattivo, è gratis.</WordOfAnimalsHostileTip>
+	<WordOfAnimalsGoodwill>Benevolenza persa con Parola degli animali sugli animali di una fazione</WordOfAnimalsGoodwill>
+	<TradersLeave>I mercanti di {0} se ne vanno dopo che hai usato Parola degli animali sui loro animali.</TradersLeave>
+	<TradersAttack>I mercanti di {0} diventano ostili e attaccano dopo che hai usato di nuovo Parola degli animali sui loro animali!</TradersAttack>
+	<MindControlHostile>Il controllo mentale sui membri di una fazione costa benevolenza</MindControlHostile>
+	<MindControlHostileTip>Se attivo, controllare mentalmente un membro di un’altra fazione fa perdere benevolenza con essa (-30). I suoi mercanti sulla mappa se ne vanno e, se si ripete, la fazione diventa ostile e i suoi mercanti attaccano. Le sue cerimonie di conferimento vengono annullate e il titolo è negato.</MindControlHostileTip>
+	<MindControlDenyTitle>Nega il titolo definitivamente</MindControlDenyTitle>
+	<MindControlDenyTitleTip>Se attivo, una cerimonia di conferimento annullata dal controllo mentale toglie anche il favore che aveva fruttato il titolo, quindi non viene riproposta. Se disattivo, la cerimonia può essere ritentata.</MindControlDenyTitleTip>
+	<TradersLeaveMindControl>I mercanti di {0} se ne vanno dopo che hai usato il controllo mentale su uno dei loro.</TradersLeaveMindControl>
+	<TradersAttackMindControl>I mercanti di {0} diventano ostili e attaccano dopo che hai usato di nuovo il controllo mentale sui loro!</TradersAttackMindControl>
+	<BestowingDenied>La cerimonia di conferimento di {0} è annullata dopo che hai usato il controllo mentale su uno dei loro. Gli emissari se ne vanno e il titolo è negato.</BestowingDenied>
+	<ResetToDefaults>Ripristina i valori predefiniti</ResetToDefaults>
+</LanguageData>

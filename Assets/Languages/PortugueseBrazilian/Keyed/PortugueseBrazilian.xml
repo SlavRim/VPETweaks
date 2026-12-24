@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<SmeltYield>Eltex recuperado ao fundir armas de eltex</SmeltYield>
+	<RecycleYield>Materiais recuperados ao reciclar roupas de eltex</RecycleYield>
+	<AllowPsyringSelfEmbed>Permitir embutir «criar psianel» em um psianel</AllowPsyringSelfEmbed>
+	<AllowPsyringSelfEmbedTip>Se desativado, «criar psianel» não é oferecido como psicast armazenado em um psianel.</AllowPsyringSelfEmbedTip>
+	<ResurrectPsychosis>Ressuscitar sempre causa psicose de ressurreição</ResurrectPsychosis>
+	<ResurrectPsychosisTip>Se ativado, a psicose de ressurreição só pode ser curada transferindo-a com troca de saúde, não com itens.</ResurrectPsychosisTip>
+	<AnimalTimeReversal>A reversão do tempo pode mirar animais</AnimalTimeReversal>
+	<AnimalTimeReversalTip>Se ativado, o psicopoder de reversão do tempo (reversão de idade) também pode ser lançado em animais. Um animal com menos de dez anos passa a ter um ano.</AnimalTimeReversalTip>
+	<TameWithWordOfAnimals>Domar com palavra dos animais quando possível</TameWithWordOfAnimals>
+	<TameWithWordOfAnimalsTip>Se ativado, um colono mandado domar um animal lança a palavra dos animais nele, se conhecer o psicopoder e puder lançá-lo. Se falhar, o animal pode ficar furioso.</TameWithWordOfAnimalsTip>
+	<WordOfAnimalsHostile>Palavra dos animais em animais de facção custa boa vontade</WordOfAnimalsHostile>
+	<WordOfAnimalsHostileTip>Se ativado, lançar Palavra dos animais em um animal de outra facção custa boa vontade com ela (configurável, -30 por padrão) e seus comerciantes no mapa vão embora. Repetir torna a facção hostil e seus comerciantes atacam. Se desativado, é grátis.</WordOfAnimalsHostileTip>
+	<WordOfAnimalsGoodwill>Boa vontade perdida por Palavra dos animais em animais de facção</WordOfAnimalsGoodwill>
+	<TradersLeave>Os comerciantes de {0} estão indo embora após você usar Palavra dos animais nos animais deles.</TradersLeave>
+	<TradersAttack>Os comerciantes de {0} ficam hostis e atacam após você usar Palavra dos animais neles de novo!</TradersAttack>
+	<MindControlHostile>Controle mental em membros de facção custa boa vontade</MindControlHostile>
+	<MindControlHostileTip>Se ativado, usar controle mental em um membro de outra facção custa boa vontade com ela (-30). Seus comerciantes no mapa vão embora e, se repetir, a facção fica hostil e os comerciantes atacam. Suas cerimônias de concessão são canceladas e o título é negado.</MindControlHostileTip>
+	<MindControlDenyTitle>Negar o título definitivamente</MindControlDenyTitle>
+	<MindControlDenyTitleTip>Se ativado, uma cerimônia de concessão cancelada por controle mental também tira o favor que rendeu o título, então ela não é oferecida de novo. Se desativado, a cerimônia pode ser tentada outra vez.</MindControlDenyTitleTip>
+	<TradersLeaveMindControl>Os comerciantes de {0} estão indo embora depois que você usou controle mental em um deles.</TradersLeaveMindControl>
+	<TradersAttackMindControl>Os comerciantes de {0} ficam hostis e atacam depois que você usou controle mental neles de novo!</TradersAttackMindControl>
+	<BestowingDenied>A cerimônia de concessão de {0} foi cancelada depois que você usou controle mental em um deles. Os enviados vão embora e o título é negado.</BestowingDenied>
+	<ResetToDefaults>Restaurar padrões</ResetToDefaults>
+</LanguageData>

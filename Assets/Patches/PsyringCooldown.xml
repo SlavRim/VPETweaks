@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+	<!-- Craft psyring: a one-year cooldown (3600000 ticks = 60 days * 60000 ticks). -->
+	<Operation Class="PatchOperationRemove">
+		<success>Always</success>
+		<xpath>Defs/*[defName="VPE_CraftPsyRing"]/cooldownTime</xpath>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/*[defName="VPE_CraftPsyRing"]</xpath>
+		<value>
+			<cooldownTime>3600000</cooldownTime>
+		</value>
+	</Operation>
+
+</Patch>

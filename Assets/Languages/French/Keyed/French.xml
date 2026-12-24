@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<SmeltYield>Eltex récupéré en fondant des armes en eltex</SmeltYield>
+	<RecycleYield>Matériaux récupérés en recyclant des vêtements en eltex</RecycleYield>
+	<AllowPsyringSelfEmbed>Autoriser l’incorporation de « créer un psyanneau » dans un psyanneau</AllowPsyringSelfEmbed>
+	<AllowPsyringSelfEmbedTip>Si désactivé, « créer un psyanneau » n’est pas proposé comme psycast stocké dans un psyanneau.</AllowPsyringSelfEmbedTip>
+	<ResurrectPsychosis>La résurrection cause toujours la psychose de résurrection</ResurrectPsychosis>
+	<ResurrectPsychosisTip>Si activé, la psychose de résurrection ne peut être guérie qu’en la transférant avec l’échange de santé, pas avec des objets.</ResurrectPsychosisTip>
+	<AnimalTimeReversal>L’inversion du temps peut cibler les animaux</AnimalTimeReversal>
+	<AnimalTimeReversalTip>Si activé, le psycast d’inversion du temps (inversion de l’âge) peut aussi être lancé sur des animaux. Un animal de moins de dix ans a alors un an.</AnimalTimeReversalTip>
+	<TameWithWordOfAnimals>Apprivoiser avec la parole des animaux si possible</TameWithWordOfAnimals>
+	<TameWithWordOfAnimalsTip>Si activé, un colon chargé d’apprivoiser un animal lance plutôt la parole des animaux sur lui, s’il connaît ce psycast et peut le lancer. L’animal peut devenir enragé en cas d’échec.</TameWithWordOfAnimalsTip>
+	<WordOfAnimalsHostile>Mot des animaux sur les animaux de faction : coûte de la bonne volonté</WordOfAnimalsHostile>
+	<WordOfAnimalsHostileTip>Si activé, lancer Parole des animaux sur l'animal d'une autre faction coûte de la bonne volonté auprès d'elle (configurable, -30 par défaut) et ses marchands sur la carte partent. Recommencer rend la faction hostile et ses marchands attaquent. Si désactivé, c'est gratuit.</WordOfAnimalsHostileTip>
+	<WordOfAnimalsGoodwill>Bonne volonté perdue par Parole des animaux sur les animaux d'une faction</WordOfAnimalsGoodwill>
+	<TradersLeave>Les marchands de {0} partent après votre usage de Parole des animaux sur leurs animaux.</TradersLeave>
+	<TradersAttack>Les marchands de {0} deviennent hostiles et attaquent après un nouvel usage de Parole des animaux sur leurs animaux !</TradersAttack>
+	<MindControlHostile>Le contrôle mental sur les membres d’une faction coûte de la bonne volonté</MindControlHostile>
+	<MindControlHostileTip>Si activé, contrôler mentalement un membre d’une autre faction fait perdre de la bonne volonté auprès d’elle (-30). Ses marchands présents sur la carte partent, et recommencer rend la faction hostile et ses marchands attaquent. Ses cérémonies d’investiture sont annulées et le titre est refusé.</MindControlHostileTip>
+	<MindControlDenyTitle>Refuser définitivement le titre</MindControlDenyTitle>
+	<MindControlDenyTitleTip>Si activé, une cérémonie d’investiture annulée par le contrôle mental retire aussi la faveur qui a mérité le titre, et elle n’est donc pas proposée de nouveau. Si désactivé, la cérémonie peut être retentée.</MindControlDenyTitleTip>
+	<TradersLeaveMindControl>Les marchands de {0} partent après que vous avez utilisé le contrôle mental sur l’un des leurs.</TradersLeaveMindControl>
+	<TradersAttackMindControl>Les marchands de {0} deviennent hostiles et attaquent après que vous avez de nouveau utilisé le contrôle mental sur les leurs !</TradersAttackMindControl>
+	<BestowingDenied>La cérémonie d’investiture de {0} est annulée après que vous avez utilisé le contrôle mental sur l’un des leurs. Les émissaires partent et le titre est refusé.</BestowingDenied>
+	<ResetToDefaults>Rétablir les valeurs par défaut</ResetToDefaults>
+</LanguageData>

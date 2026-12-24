@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<SmeltYield>Eltex obtenido al fundir armas de eltex</SmeltYield>
+	<RecycleYield>Materiales obtenidos al reciclar ropa de eltex</RecycleYield>
+	<AllowPsyringSelfEmbed>Permitir incrustar «crear psianillo» en un psianillo</AllowPsyringSelfEmbed>
+	<AllowPsyringSelfEmbedTip>Si está desactivado, «crear psianillo» no se ofrece como psicasto almacenado en un psianillo.</AllowPsyringSelfEmbedTip>
+	<ResurrectPsychosis>Resucitar siempre provoca psicosis de resurrección</ResurrectPsychosis>
+	<ResurrectPsychosisTip>Si está activado, la psicosis de resurrección solo se cura transfiriéndola con intercambio de salud, no con objetos.</ResurrectPsychosisTip>
+	<AnimalTimeReversal>La reversión del tiempo puede afectar a animales</AnimalTimeReversal>
+	<AnimalTimeReversalTip>Si está activado, el psipoder de reversión del tiempo (reversión de edad) también puede lanzarse sobre animales. Un animal de menos de diez años pasa a tener un año.</AnimalTimeReversalTip>
+	<TameWithWordOfAnimals>Domar con palabra de animales si es posible</TameWithWordOfAnimals>
+	<TameWithWordOfAnimalsTip>Si está activado, un colono al que se ordena domar un animal lanza sobre él palabra de animales, si conoce el psipoder y puede lanzarlo. Si falla, el animal puede volverse frenético.</TameWithWordOfAnimalsTip>
+	<WordOfAnimalsHostile>Palabra de los animales sobre animales de facción cuesta buena voluntad</WordOfAnimalsHostile>
+	<WordOfAnimalsHostileTip>Si está activado, lanzar Palabra de los animales sobre un animal de otra facción cuesta buena voluntad con ella (configurable, -30 por defecto) y sus comerciantes en el mapa se marchan. Repetirlo vuelve hostil a la facción y sus comerciantes atacan. Si está desactivado, es gratis.</WordOfAnimalsHostileTip>
+	<WordOfAnimalsGoodwill>Buena voluntad perdida por Palabra de los animales sobre animales de facción</WordOfAnimalsGoodwill>
+	<TradersLeave>Los comerciantes de {0} se marchan tras usar Palabra de los animales sobre sus animales.</TradersLeave>
+	<TradersAttack>¡Los comerciantes de {0} se vuelven hostiles y atacan tras usar de nuevo Palabra de los animales sobre sus animales!</TradersAttack>
+	<MindControlHostile>El control mental sobre miembros de una facción cuesta buena voluntad</MindControlHostile>
+	<MindControlHostileTip>Si está activado, usar control mental sobre un miembro de otra facción cuesta buena voluntad con ella (-30). Sus comerciantes en el mapa se van y, si se repite, la facción se vuelve hostil y sus comerciantes atacan. Sus ceremonias de concesión se cancelan y se deniega el título.</MindControlHostileTip>
+	<MindControlDenyTitle>Denegar el título para siempre</MindControlDenyTitle>
+	<MindControlDenyTitleTip>Si está activado, una ceremonia de concesión cancelada por control mental también quita el favor que dio el título, así que no se vuelve a ofrecer. Si está desactivado, la ceremonia puede repetirse.</MindControlDenyTitleTip>
+	<TradersLeaveMindControl>Los comerciantes de {0} se van después de que usaras control mental sobre uno de ellos.</TradersLeaveMindControl>
+	<TradersAttackMindControl>¡Los comerciantes de {0} se vuelven hostiles y atacan después de que usaras otra vez control mental sobre los suyos!</TradersAttackMindControl>
+	<BestowingDenied>La ceremonia de concesión de {0} se cancela después de que usaras control mental sobre uno de los suyos. Los enviados se van y se deniega el título.</BestowingDenied>
+	<ResetToDefaults>Restablecer valores predeterminados</ResetToDefaults>
+</LanguageData>

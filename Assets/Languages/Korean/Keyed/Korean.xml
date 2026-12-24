@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<SmeltYield>엘텍스 무기를 녹여 돌려받는 엘텍스</SmeltYield>
+	<RecycleYield>엘텍스 의류를 재활용하여 돌려받는 재료</RecycleYield>
+	<AllowPsyringSelfEmbed>사이링 제작을 사이링에 내장하도록 허용</AllowPsyringSelfEmbed>
+	<AllowPsyringSelfEmbedTip>끄면 사이링 제작이 사이링에 저장되는 초능력으로 표시되지 않습니다.</AllowPsyringSelfEmbedTip>
+	<ResurrectPsychosis>부활이 항상 부활 정신병을 일으킴</ResurrectPsychosis>
+	<ResurrectPsychosisTip>켜면 부활 정신병은 건강 교환으로 옮기는 방법으로만 치료할 수 있고, 아이템으로는 치료할 수 없습니다.</ResurrectPsychosisTip>
+	<AnimalTimeReversal>시간 역행을 동물에게 사용 가능</AnimalTimeReversal>
+	<AnimalTimeReversalTip>켜면 시간 역행(나이 되돌리기) 사이캐스트를 동물에게도 사용할 수 있습니다. 10살 미만의 동물은 1살이 됩니다.</AnimalTimeReversalTip>
+	<TameWithWordOfAnimals>가능하면 동물의 말로 길들이기</TameWithWordOfAnimals>
+	<TameWithWordOfAnimalsTip>켜면 동물을 길들이도록 지시받은 정착민이 ‘동물의 말’ 사이캐스트를 알고 쓸 수 있을 때 대신 그것을 시전합니다. 실패하면 동물이 난폭해질 수 있습니다.</TameWithWordOfAnimalsTip>
+	<WordOfAnimalsHostile>파벌 동물에게 동물의 말 사용 시 호감도 하락</WordOfAnimalsHostile>
+	<WordOfAnimalsHostileTip>켜면 다른 파벌의 동물에게 동물의 말을 사용할 때 해당 파벌과의 호감도가 떨어지고(설정 가능, 기본 -30) 지도에 있는 그 파벌의 상인이 떠납니다. 다시 하면 파벌이 적대적으로 변하고 상인이 공격합니다. 끄면 대가가 없습니다.</WordOfAnimalsHostileTip>
+	<WordOfAnimalsGoodwill>파벌 동물에게 동물의 말을 쓸 때 잃는 호감도</WordOfAnimalsGoodwill>
+	<TradersLeave>{0}의 동물에게 동물의 말을 사용해서 그 상인들이 떠나고 있습니다.</TradersLeave>
+	<TradersAttack>{0}의 동물에게 동물의 말을 다시 사용해서 그 상인들이 적대적으로 변해 공격합니다!</TradersAttack>
+	<MindControlHostile>진영 구성원에 대한 정신 지배가 호감도를 깎음</MindControlHostile>
+	<MindControlHostileTip>켜면 다른 진영의 구성원에게 정신 지배를 쓸 때 해당 진영과의 호감도가 떨어집니다(-30). 맵에 있는 상인은 떠나고, 반복하면 진영이 적대하며 상인이 공격합니다. 서임식은 취소되고 작위는 거부됩니다.</MindControlHostileTip>
+	<MindControlDenyTitle>작위를 영구히 거부</MindControlDenyTitle>
+	<MindControlDenyTitleTip>켜면 정신 지배로 취소된 서임식은 작위를 얻게 한 호의도 빼앗아 다시 제안되지 않습니다. 끄면 서임식을 다시 시도할 수 있습니다.</MindControlDenyTitleTip>
+	<TradersLeaveMindControl>{0}의 사람에게 정신 지배를 사용해서 그들의 상인이 떠납니다.</TradersLeaveMindControl>
+	<TradersAttackMindControl>{0}의 사람에게 다시 정신 지배를 사용해서 그들의 상인이 적대하며 공격합니다!</TradersAttackMindControl>
+	<BestowingDenied>{0}의 사람에게 정신 지배를 사용해서 서임식이 취소되었습니다. 사절은 떠나고 작위는 거부됩니다.</BestowingDenied>
+	<ResetToDefaults>기본값으로 되돌리기</ResetToDefaults>
+</LanguageData>

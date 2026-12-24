@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<SmeltYield>Eltex odzyskiwany z przetapiania broni z eltexu</SmeltYield>
+	<RecycleYield>Materiały odzyskiwane z recyklingu odzieży z eltexu</RecycleYield>
+	<AllowPsyringSelfEmbed>Zezwalaj na wbudowanie „tworzenia psypierścienia” w psypierścień</AllowPsyringSelfEmbed>
+	<AllowPsyringSelfEmbedTip>Gdy wyłączone, „tworzenie psypierścienia” nie jest oferowane jako psymoc zapisana w psypierścieniu.</AllowPsyringSelfEmbedTip>
+	<ResurrectPsychosis>Wskrzeszenie zawsze powoduje psychozę wskrzeszenia</ResurrectPsychosis>
+	<ResurrectPsychosisTip>Gdy włączone, psychozę wskrzeszenia można wyleczyć tylko przez przeniesienie jej za pomocą zamiany zdrowia, a nie przedmiotami.</ResurrectPsychosisTip>
+	<AnimalTimeReversal>Cofnięcie czasu może celować w zwierzęta</AnimalTimeReversal>
+	<AnimalTimeReversalTip>Gdy włączone, psycast cofnięcia czasu (odmładzania) można rzucić także na zwierzęta. Zwierzę młodsze niż dziesięć lat staje się roczne.</AnimalTimeReversalTip>
+	<TameWithWordOfAnimals>Oswajaj słowem zwierząt, gdy to możliwe</TameWithWordOfAnimals>
+	<TameWithWordOfAnimalsTip>Gdy włączone, osadnik wysłany do oswojenia zwierzęcia rzuca na nie zamiast tego słowo zwierząt, jeśli zna ten psycast i może go użyć. W razie porażki zwierzę może wpaść w szał.</TameWithWordOfAnimalsTip>
+	<WordOfAnimalsHostile>Słowo zwierząt na zwierzętach frakcji kosztuje dobrą wolę</WordOfAnimalsHostile>
+	<WordOfAnimalsHostileTip>Gdy włączone, użycie Słowa zwierząt na zwierzęciu innej frakcji kosztuje dobrą wolę u tej frakcji (konfigurowalne, domyślnie -30), a jej kupcy na mapie odchodzą. Powtórzenie czyni frakcję wrogą, a jej kupcy atakują. Gdy wyłączone, jest za darmo.</WordOfAnimalsHostileTip>
+	<WordOfAnimalsGoodwill>Utrata dobrej woli przez Słowo zwierząt na zwierzętach frakcji</WordOfAnimalsGoodwill>
+	<TradersLeave>Kupcy frakcji {0} odchodzą po użyciu Słowa zwierząt na ich zwierzętach.</TradersLeave>
+	<TradersAttack>Kupcy frakcji {0} stają się wrodzy i atakują po ponownym użyciu Słowa zwierząt na ich zwierzętach!</TradersAttack>
+	<MindControlHostile>Kontrola umysłu na członkach frakcji kosztuje życzliwość</MindControlHostile>
+	<MindControlHostileTip>Gdy włączone, kontrola umysłu na członku innej frakcji kosztuje życzliwość tej frakcji (-30). Jej handlarze na mapie odchodzą, a przy powtórzeniu frakcja staje się wrogia i jej handlarze atakują. Jej ceremonie nadania tytułu zostają odwołane, a tytuł odmówiony.</MindControlHostileTip>
+	<MindControlDenyTitle>Odmów tytułu na stałe</MindControlDenyTitle>
+	<MindControlDenyTitleTip>Gdy włączone, ceremonia nadania tytułu odwołana przez kontrolę umysłu odbiera też łaskę, która dała tytuł, więc nie zostanie zaoferowana ponownie. Gdy wyłączone, ceremonię można powtórzyć.</MindControlDenyTitleTip>
+	<TradersLeaveMindControl>Handlarze frakcji {0} odchodzą po tym, jak użyto kontroli umysłu na jednym z nich.</TradersLeaveMindControl>
+	<TradersAttackMindControl>Handlarze frakcji {0} stają się wrogo nastawieni i atakują po ponownym użyciu kontroli umysłu na ich ludziach!</TradersAttackMindControl>
+	<BestowingDenied>Ceremonia nadania tytułu frakcji {0} zostaje odwołana po użyciu kontroli umysłu na jednym z ich ludzi. Wysłannicy odchodzą, a tytuł zostaje odmówiony.</BestowingDenied>
+	<ResetToDefaults>Przywróć domyślne</ResetToDefaults>
+</LanguageData>

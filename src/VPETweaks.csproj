@@ -1,0 +1,40 @@
+<Project Sdk="SlavRim.ModSdk">
+
+	<PropertyGroup>
+		<ModName>VPETweaks</ModName>
+		<RootNamespace>VPETweaks</RootNamespace>
+		<PackageId>Sl4vP0weR.VPETweaks</PackageId>
+	</PropertyGroup>
+
+	<!--
+		Vanilla Psycasts Expanded and the Vanilla Expanded Framework are referenced from the git submodules in
+		external/ (initialize them with "git submodule update -i"), whose repositories ship the built assemblies of every game version in <version>/Assemblies/:
+			https://github.com/Vanilla-Expanded/VanillaPsycastsExpanded
+			https://github.com/Vanilla-Expanded/VanillaExpandedFramework
+		Set VpeDir / VefDir (for example in LocalPaths.props) to use other copies. Both are provided at runtime by their mods, so neither is shipped.
+	-->
+	<PropertyGroup>
+		<VpeDir Condition="'$(VpeDir)' == ''">$(ModRoot)external/VanillaPsycastsExpanded/</VpeDir>
+		<VefDir Condition="'$(VefDir)' == ''">$(ModRoot)external/VanillaExpandedFramework/</VefDir>
+		<!-- The framework's assembly is VFECore in 1.5 and VEF since 1.6. -->
+		<VefAssembly Condition="'$(GameVersion)' == '1.5'">VFECore</VefAssembly>
+		<VefAssembly Condition="'$(VefAssembly)' == ''">VEF</VefAssembly>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Lib.Harmony" Version="2.3.3" ExcludeAssets="runtime" PrivateAssets="all" />
+
+		<Reference Include="VanillaPsycastsExpanded">
+			<HintPath>$(VpeDir)$(GameVersion)/Assemblies/VanillaPsycastsExpanded.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+		<Reference Include="$(VefAssembly)">
+			<HintPath>$(VefDir)$(GameVersion)/Assemblies/$(VefAssembly).dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+
+		<!-- VPE keeps most of what this mod touches private or internal. -->
+		<Publicize Include="VanillaPsycastsExpanded;$(VefAssembly)" />
+	</ItemGroup>
+
+</Project>

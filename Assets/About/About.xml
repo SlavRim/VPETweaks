@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>VPE Tweaks</name>
+	<author>Sl4vP0weR</author>
+	<packageId>Sl4vP0weR.VPETweaks</packageId>
+	<url>https://github.com/SlavRim/VPETweaks</url>
+	<supportedVersions>
+		<li>1.5</li>
+		<li>1.6</li>
+		<li>1.7</li>
+	</supportedVersions>
+	<modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+		</li>
+		<li>
+			<packageId>Ludeon.RimWorld.Royalty</packageId>
+			<displayName>Royalty</displayName>
+		</li>
+		<li>
+			<packageId>VanillaExpanded.VPsycastsE</packageId>
+			<displayName>Vanilla Psycasts Expanded</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2842502659</steamWorkshopUrl>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>brrainz.harmony</li>
+		<li>Ludeon.RimWorld.Royalty</li>
+		<li>VanillaExpanded.VPsycastsE</li>
+	</loadAfter>
+	<description><![CDATA[RimWorld mod that balances Vanilla Psycasts Expanded to be fair and reasonable.
+
+Requires <b>Royalty</b>, <b>Vanilla Psycasts Expanded</b> (for the eltex material) and <b>Harmony</b>.
+
+<b>Material costs</b>
+Royalty's eltex gear has no material cost, so it gives nothing back. It now costs:
+
+<b>Item | Cost</b>
+Eltex staff | 35 plasteel, 8 eltex
+Eltex helmet | 40 steel, 10 plasteel, 3 eltex
+Eltex skullcap | 15 steel, 8 eltex
+Eltex shirt | 25 hyperweave, 1 eltex
+Eltex vest | 30 hyperweave, 3 eltex
+Eltex robe | 50 hyperweave, 4 eltex
+Eltex cape | 40 hyperweave, 4 eltex
+
+Vanilla Psycasts Expanded's recipes for the eltex clothes now take <b>hyperweave</b> instead of any textile, in the amounts above.
+
+<b>Smelting eltex weapons</b>
+Eltex weapons can be smelted at an electric smelter and return <b>half of their eltex</b> by default: 4 from the eltex staff, 2 from the eltex dagger, mace and sword, along with the usual quarter of their metal. The share is configurable in the mod settings.
+
+<b>Recycling eltex apparel</b>
+The tailoring benches get a <b>recycle eltex apparel</b> bill. It takes an eltex shirt, vest, robe, cape or mask and returns half of the materials it was made from (configurable; fractions are rounded randomly, so a shirt gives 1 eltex half of the time).
+
+<b>Psycast balance</b>
+• <b>Word of animals</b> cast on an animal that belongs to another faction is a hostile action: that faction loses goodwill with you (-30 by default, configurable), whether the animal is tamed, calmed or turns manhunter. Its traders on the map also leave. If you do it to that faction again, it turns hostile and its traders attack. Once the traders have left, the faction forgives the offense, so you can try again after you have regained its goodwill.
+• Colonists ordered to <b>tame</b> an animal cast <b>word of animals</b> on it instead, when they know the psycast and can cast it. As usual, a failed cast can turn the animal manhunter.
+• <b>Mind control</b> on a member of another faction is a hostile action: that faction loses goodwill with you (-30), its traders on the map leave (or attack, if you keep doing it), and its bestowing ceremonies are cancelled and the title denied. By default the favor that earned it is lost too, so the ceremony is not offered again (configurable).
+• <b>Resurrect</b> always causes <b>resurrection psychosis</b>, regardless of how fresh the corpse is.
+• Resurrection psychosis can no longer be cured by items such as healer mech serum. The only cure is <b>health swap</b>, which now also moves the psychosis to the second target.
+• <b>Time reversal</b> (age reversal) can now be cast on animals. It de-ages them by the usual ten years, but never below one year old: an animal younger than ten becomes one year old.
+• <b>Craft psyring</b> can no longer be chosen as the psycast stored in a psyring.
+• <b>Craft psyring</b> now has a cooldown of a whole year (60 days).
+• <b>Steel and rock constructs</b> now die when their caster loses the ability to cast them, such as when the psyring that gave it is taken off.
+
+<b>Links</b>
+• Source code (https://github.com/SlavRim/VPETweaks)]]></description>
+</ModMetaData>

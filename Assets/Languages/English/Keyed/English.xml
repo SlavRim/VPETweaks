@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<SmeltYield>Eltex returned by smelting eltex weapons</SmeltYield>
+	<RecycleYield>Materials returned by recycling eltex apparel</RecycleYield>
+	<AllowPsyringSelfEmbed>Allow craft psyring to be embedded in a psyring</AllowPsyringSelfEmbed>
+	<AllowPsyringSelfEmbedTip>When off, craft psyring is not offered as the psycast stored in a psyring.</AllowPsyringSelfEmbedTip>
+	<ResurrectPsychosis>Resurrect always causes resurrection psychosis</ResurrectPsychosis>
+	<ResurrectPsychosisTip>When on, resurrection psychosis can only be cured by transferring it with health swap, not by items.</ResurrectPsychosisTip>
+	<AnimalTimeReversal>Time reversal can target animals</AnimalTimeReversal>
+	<AnimalTimeReversalTip>When on, the time reversal psycast (age reversal) can also be cast on animals. An animal younger than ten years becomes one year old.</AnimalTimeReversalTip>
+	<TameWithWordOfAnimals>Tame with word of animals when possible</TameWithWordOfAnimals>
+	<TameWithWordOfAnimalsTip>When on, a colonist ordered to tame an animal casts word of animals on it instead, if they know the psycast and can cast it. It may turn the animal manhunter if it fails.</TameWithWordOfAnimalsTip>
+	<WordOfAnimalsHostile>Word of animals on faction animals costs goodwill</WordOfAnimalsHostile>
+	<WordOfAnimalsHostileTip>When on, casting word of animals on an animal of another faction costs goodwill with that faction (configurable, -30 by default) and makes its traders on the map leave. Doing it again turns the faction hostile and its traders attack. When off, it is free.</WordOfAnimalsHostileTip>
+	<WordOfAnimalsGoodwill>Goodwill lost by word of animals on faction animals</WordOfAnimalsGoodwill>
+	<TradersLeave>{0} traders are leaving after you used word of animals on their animals.</TradersLeave>
+	<TradersAttack>{0} traders turn hostile and attack after you used word of animals on their animals again!</TradersAttack>
+	<MindControlHostile>Mind control on faction members costs goodwill</MindControlHostile>
+	<MindControlHostileTip>When on, mind controlling a member of another faction costs goodwill with that faction (-30). Its traders on the map leave, and doing it again turns the faction hostile and its traders attack. Its bestowing ceremonies are cancelled and the title is denied.</MindControlHostileTip>
+	<MindControlDenyTitle>Deny the title for good</MindControlDenyTitle>
+	<MindControlDenyTitleTip>When on, a bestowing ceremony cancelled by mind control also takes away the favor that earned the title, so it is not offered again. When off, the ceremony can be retried.</MindControlDenyTitleTip>
+	<TradersLeaveMindControl>{0} traders are leaving after you used mind control on one of their people.</TradersLeaveMindControl>
+	<TradersAttackMindControl>{0} traders turn hostile and attack after you used mind control on their people again!</TradersAttackMindControl>
+	<BestowingDenied>The {0} bestowing ceremony is cancelled after you used mind control on one of their people. The envoys leave and the title is denied.</BestowingDenied>
+	<ResetToDefaults>Reset to defaults</ResetToDefaults>
+</LanguageData>

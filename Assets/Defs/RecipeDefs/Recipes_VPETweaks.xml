@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<RecipeDef>
+		<defName>VPETweaks_RecycleEltexApparel</defName>
+		<label>recycle eltex apparel</label>
+		<description>Carefully unpick eltex apparel to recover half of the materials it was made from.</description>
+		<jobString>Recycling eltex apparel.</jobString>
+		<workAmount>2000</workAmount>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<effectWorking>Tailor</effectWorking>
+		<soundWorking>Recipe_Tailor</soundWorking>
+		<recipeUsers>
+			<li>HandTailoringBench</li>
+			<li>ElectricTailoringBench</li>
+		</recipeUsers>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Apparel_PsyfocusShirt</li>
+						<li>Apparel_PsyfocusVest</li>
+						<li>Apparel_PsyfocusRobe</li>
+						<li>VPE_Apparel_EltexCape</li>
+						<li>VPE_Apparel_EltexMask</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Apparel_PsyfocusShirt</li>
+				<li>Apparel_PsyfocusVest</li>
+				<li>Apparel_PsyfocusRobe</li>
+				<li>VPE_Apparel_EltexCape</li>
+				<li>VPE_Apparel_EltexMask</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<modExtensions>
+			<!-- Products are added in code: this fraction of each ingredient's cost list. -->
+			<li Class="VPETweaks.RecycleExtension">
+				<yield>0.5</yield>
+			</li>
+		</modExtensions>
+	</RecipeDef>
+
+</Defs>

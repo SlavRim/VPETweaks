@@ -1,0 +1,8 @@
+[submodule "external/VanillaPsycastsExpanded"]
+	path = external/VanillaPsycastsExpanded
+	url = https://github.com/Vanilla-Expanded/VanillaPsycastsExpanded
+	shallow = true
+[submodule "external/VanillaExpandedFramework"]
+	path = external/VanillaExpandedFramework
+	url = https://github.com/Vanilla-Expanded/VanillaExpandedFramework
+	shallow = true

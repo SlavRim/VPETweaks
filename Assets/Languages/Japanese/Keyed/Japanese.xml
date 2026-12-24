@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<SmeltYield>エルテックス武器の溶解で得られるエルテックス</SmeltYield>
+	<RecycleYield>エルテックス衣類のリサイクルで得られる素材</RecycleYield>
+	<AllowPsyringSelfEmbed>サイリング作成をサイリングに埋め込めるようにする</AllowPsyringSelfEmbed>
+	<AllowPsyringSelfEmbedTip>オフの場合、サイリング作成はサイリングに保存するサイキックとして選択できません。</AllowPsyringSelfEmbedTip>
+	<ResurrectPsychosis>蘇生が常に蘇生精神病を引き起こす</ResurrectPsychosis>
+	<ResurrectPsychosisTip>オンの場合、蘇生精神病はヘルススワップで移すことでのみ治療でき、アイテムでは治せません。</ResurrectPsychosisTip>
+	<AnimalTimeReversal>時間逆行を動物にも使えるようにする</AnimalTimeReversal>
+	<AnimalTimeReversalTip>オンの場合、サイキック能力「時間逆行」(年齢の逆行)を動物にも使えます。10歳未満の動物は1歳になります。</AnimalTimeReversalTip>
+	<TameWithWordOfAnimals>可能なら動物の言葉で手なずける</TameWithWordOfAnimals>
+	<TameWithWordOfAnimalsTip>オンの場合、動物を手なずける指示を受けた入植者は、「動物の言葉」を習得していて使用できるなら、代わりにそれを使います。失敗すると動物が凶暴化することがあります。</TameWithWordOfAnimalsTip>
+	<WordOfAnimalsHostile>派閥の動物への動物の言葉で好感度が下がる</WordOfAnimalsHostile>
+	<WordOfAnimalsHostileTip>オンにすると、他の派閥の動物に動物の言葉を使うとその派閥との好感度が下がり（設定可能、既定は -30）、マップ上のその商人が去ります。再度行うと派閥が敵対し、商人が攻撃してきます。オフの場合は無料です。</WordOfAnimalsHostileTip>
+	<WordOfAnimalsGoodwill>派閥の動物への動物の言葉で失う好感度</WordOfAnimalsGoodwill>
+	<TradersLeave>動物の言葉を{0}の動物に使ったため、その商人が去っていく。</TradersLeave>
+	<TradersAttack>動物の言葉を{0}の動物にまた使ったため、その商人が敵対して襲いかかってきた！</TradersAttack>
+	<MindControlHostile>派閥の人物への精神支配が好感度を下げる</MindControlHostile>
+	<MindControlHostileTip>オンの場合、他の派閥の人物に精神支配を使うとその派閥との好感度が下がります(-30)。マップ上の商人は去り、繰り返すと派閥が敵対して商人が攻撃してきます。叙任式は中止され、称号は与えられません。</MindControlHostileTip>
+	<MindControlDenyTitle>称号を永久に拒否する</MindControlDenyTitle>
+	<MindControlDenyTitleTip>オンの場合、精神支配で中止された叙任式は称号の元になった好意も失わせ、再び提示されません。オフの場合、叙任式をやり直せます。</MindControlDenyTitleTip>
+	<TradersLeaveMindControl>{0}の人物に精神支配を使ったため、その商人たちが立ち去ります。</TradersLeaveMindControl>
+	<TradersAttackMindControl>{0}の人物に再び精神支配を使ったため、その商人たちが敵対して攻撃してきます!</TradersAttackMindControl>
+	<BestowingDenied>{0}の人物に精神支配を使ったため、叙任式は中止されました。使者は去り、称号は与えられません。</BestowingDenied>
+	<ResetToDefaults>初期設定に戻す</ResetToDefaults>
+</LanguageData>
