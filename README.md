@@ -1,9 +1,9 @@
-# VPE Tweaks
+# Vanilla Psycasts Expanded Tweaks
 
 <!-- DESCRIPTION:START -->
 RimWorld mod that balances Vanilla Psycasts Expanded to be fair and reasonable.
 
-Requires **Royalty**, **Vanilla Psycasts Expanded** (for the eltex material) and **Harmony**.
+Requires **Royalty**, **Vanilla Psycasts Expanded** and **Harmony**.
 
 ### Material costs
 
