@@ -1,4 +1,3 @@
-using System.Runtime.CompilerServices;
 using HarmonyLib;
 using JetBrains.Annotations;
 using RimWorld.Planet;
@@ -6,14 +5,12 @@ using RimWorld.Planet;
 namespace VPETweaks.Patches;
 
 /// <summary>
-/// A colonist sent to tame a designated animal casts word of animals on it instead, if they know the psycast and
-/// can cast it now. VPE tames the animal on success; on failure the animal may turn manhunter, like any cast.
+///     A colonist sent to tame a designated animal casts word of animals on it instead, if they know the psycast and
+///     can cast it now. VPE tames the animal on success; on failure the animal may turn manhunter, like any cast.
 /// </summary>
 [UsedImplicitly(ImplicitUseTargetFlags.WithMembers)]
 public static class Tame_UsesWordOfAnimals
 {
-    private const string WordOfAnimals = "VPE_WordofAnimals";
-
     /// <summary>The ability each tame-by-psycast job was made for, until the job driver starts it.</summary>
     private static readonly ConditionalWeakTable<Job, VefAbility> Abilities = new();
 
@@ -33,13 +30,12 @@ public static class Tame_UsesWordOfAnimals
                 || !TameUtility.CanTame(animal)
                 || pawn.Map.designationManager.DesignationOn(animal, DesignationDefOf.Tame) == null
                 || animal.Downed || !animal.Awake() || !pawn.CanReserve(animal, 1, -1, null, forced)
-                || pawn.GetComp<CompAbilities>()?.LearnedAbilities.Find(a => a.def.defName == WordOfAnimals) is not { } ability
+                || pawn.GetComp<CompAbilities>()?.LearnedAbilities.Find(a => a.def == Defs.VPE_WordofAnimals) is not
+                    { } ability
                 || !ability.IsEnabledForPawn(out _)
                 || pawn.GetStatValue(StatDefOf.PsychicSensitivity) - Wildness(animal) <= 0f
                 || ability.def.jobDef is not { } jobDef)
-            {
                 return;
-            }
 
             var job = JobMaker.MakeJob(jobDef, animal);
             Abilities.Add(job, ability);

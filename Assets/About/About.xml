@@ -64,6 +64,10 @@ The tailoring benches get a <b>recycle eltex apparel</b> bill. It takes an eltex
 • <b>Time reversal</b> (age reversal) can now be cast on animals. It de-ages them by the usual ten years, but never below one year old: an animal younger than ten becomes one year old.
 • <b>Craft psyring</b> can no longer be chosen as the psycast stored in a psyring.
 • <b>Craft psyring</b> now has a cooldown of a whole year (60 days).
+• <b>Resurrect</b> now has a cooldown of a whole year (60 days).
+• <b>Health swap</b> now has a cooldown of 6 days.
+• <b>Steel constructs</b> now carry bodies (never items): they rescue downed colonists to a bed, capture downed hostiles to a prisoner bed, and haul corpses to storage or a grave. Rock constructs already hauled everything.
+• <b>Steel and rock constructs</b> can no longer be sold.
 • <b>Steel and rock constructs</b> now die when their caster loses the ability to cast them, such as when the psyring that gave it is taken off.
 
 <b>Links</b>

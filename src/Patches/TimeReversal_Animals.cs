@@ -5,8 +5,8 @@ using VanillaPsycastsExpanded.Chronopath;
 namespace VPETweaks.Patches;
 
 /// <summary>
-/// Time reversal (the age reversal psycast) can also target animals. An animal is de-aged by the same
-/// ten years as a person, but never below one year old: an animal younger than ten ends up one year old.
+///     Time reversal (the age reversal psycast) can also target animals. An animal is de-aged by the same
+///     ten years as a person, but never below one year old: an animal younger than ten ends up one year old.
 /// </summary>
 [UsedImplicitly(ImplicitUseTargetFlags.WithMembers)]
 public static class TimeReversal_Animals
@@ -26,9 +26,7 @@ public static class TimeReversal_Animals
                 Mod.Settings.AnimalTimeReversal &&
                 IsAnimal(target.Thing as Pawn) &&
                 ability.def == Defs.VPE_TimeReversal)
-            {
                 __result = true;
-            }
         }
     }
 

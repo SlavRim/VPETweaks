@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+	<!-- Health swap: a cooldown of 6 days (360000 ticks = 6 days * 60000 ticks). -->
+	<Operation Class="PatchOperationRemove">
+		<success>Always</success>
+		<xpath>Defs/*[defName="VPE_HealthSwap"]/cooldownTime</xpath>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/*[defName="VPE_HealthSwap"]</xpath>
+		<value>
+			<cooldownTime>360000</cooldownTime>
+		</value>
+	</Operation>
+
+</Patch>

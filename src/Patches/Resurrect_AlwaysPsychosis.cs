@@ -14,12 +14,11 @@ public static class Resurrect_AlwaysPsychosis
 
     public static void Postfix(Pawn? __state)
     {
-        if (!Mod.Settings.ResurrectPsychosis || __state is not { Dead: false } pawn
-            || pawn.health.hediffSet.HasHediff(HediffDefOf.ResurrectionPsychosis)
-            || pawn.health.hediffSet.GetBrain() is not { } brain)
-        {
+        if (!Mod.Settings.ResurrectPsychosis ||
+            __state is not { Dead: false } pawn ||
+            pawn.health.hediffSet.HasHediff(HediffDefOf.ResurrectionPsychosis) ||
+            pawn.health.hediffSet.GetBrain() is not { } brain)
             return;
-        }
 
         pawn.health.AddHediff(HediffMaker.MakeHediff(HediffDefOf.ResurrectionPsychosis, pawn, brain), brain);
     }

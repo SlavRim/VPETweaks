@@ -3,8 +3,8 @@ using JetBrains.Annotations;
 namespace VPETweaks;
 
 /// <summary>
-/// Marks a recipe as a recycling recipe: every ingredient is broken down into
-/// <see cref="yield"/> of its cost list (rounded randomly).
+///     Marks a recipe as a recycling recipe: every ingredient is broken down into
+///     <see cref="yield" /> of its cost list (rounded randomly).
 /// </summary>
 [UsedImplicitly(ImplicitUseTargetFlags.WithMembers)]
 public sealed class RecycleExtension : DefModExtension
@@ -23,7 +23,7 @@ public sealed class RecycleExtension : DefModExtension
             foreach (var cost in costs)
             {
                 totals.TryGetValue(cost.thingDef, out var count);
-                totals[cost.thingDef] = count + cost.count * ingredient.stackCount * Mod.Settings.RecycleYield;
+                totals[cost.thingDef] = count + (cost.count * ingredient.stackCount * Mod.Settings.RecycleYield);
             }
         }
 

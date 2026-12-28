@@ -54,6 +54,10 @@ rounded randomly, so a shirt gives 1 eltex half of the time).
   below one year old: an animal younger than ten becomes one year old.
 - **Craft psyring** can no longer be chosen as the psycast stored in a psyring.
 - **Craft psyring** now has a cooldown of a whole year (60 days).
+- **Resurrect** now has a cooldown of a whole year (60 days).
+- **Health swap** now has a cooldown of 6 days.
+- **Steel constructs** now carry bodies (never items): they rescue downed colonists to a bed, capture downed hostiles to a prisoner bed, and haul corpses to storage or a grave. Rock constructs already hauled everything.
+- **Steel and rock constructs** can no longer be sold.
 - **Steel and rock constructs** now die when their caster loses the ability to cast them, such as when the psyring that gave it is taken off.
 
 ### Links
