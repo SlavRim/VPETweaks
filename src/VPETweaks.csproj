@@ -4,6 +4,7 @@
 		<ModName>VPETweaks</ModName>
 		<RootNamespace>VPETweaks</RootNamespace>
 		<PackageId>Sl4vP0weR.VPETweaks</PackageId>
+		<Harmony>true</Harmony>
 	</PropertyGroup>
 
 	<!--
@@ -22,8 +23,6 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Lib.Harmony" Version="2.3.3" ExcludeAssets="runtime" PrivateAssets="all" />
-
 		<Reference Include="VanillaPsycastsExpanded">
 			<HintPath>$(VpeDir)$(GameVersion)/Assemblies/VanillaPsycastsExpanded.dll</HintPath>
 			<Private>false</Private>

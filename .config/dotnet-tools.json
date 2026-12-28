@@ -8,6 +8,13 @@
         "rim-mod-tool"
       ],
       "rollForward": false
+    },
+    "jetbrains.resharper.globaltools": {
+      "version": "2026.3.2.1",
+      "commands": [
+        "jb"
+      ],
+      "rollForward": false
     }
   }
 }
