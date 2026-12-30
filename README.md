@@ -49,10 +49,12 @@ rounded randomly, so a shirt gives 1 eltex half of the time).
   not offered again (configurable).
 - **Resurrect** always causes **resurrection psychosis**, regardless of how fresh the corpse is.
 - Resurrection psychosis can no longer be cured by items such as healer mech serum. The only cure is
-  **health swap**, which now also moves the psychosis to the second target.
+  **Health swap**, which now also moves the psychosis, and resurrection sickness, to the other target.
 - **Time reversal** (age reversal) can now be cast on animals. It de-ages them by the usual ten years, but never
   below one year old: an animal younger than ten becomes one year old.
-- **Craft psyring** can no longer be chosen as the psycast stored in a psyring.
+- **Craft psyring** can no longer be chosen as the psycast stored in a psyring, and neither can **resurrect**.
+- **Resurrect** can now be cast on the corpses of animals.
+- **Health swap** can now swap health between two animals of the same race, such as two squirrels (never an animal and a person).
 - **Craft psyring** now has a cooldown of a whole year (60 days).
 - **Resurrect** now has a cooldown of a whole year (60 days).
 - **Health swap** now has a cooldown of 6 days.

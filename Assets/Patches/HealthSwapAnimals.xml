@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+	<!-- Health swap: both targets may be animals (the code only lets an animal swap with another animal). -->
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/*[defName="VPE_HealthSwap"]/targetingParametersList/li/canTargetAnimals</xpath>
+		<value>
+			<canTargetAnimals>True</canTargetAnimals>
+		</value>
+	</Operation>
+
+</Patch>

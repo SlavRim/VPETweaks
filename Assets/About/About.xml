@@ -60,9 +60,11 @@ The tailoring benches get a <b>recycle eltex apparel</b> bill. It takes an eltex
 • Colonists ordered to <b>tame</b> an animal cast <b>word of animals</b> on it instead, when they know the psycast and can cast it. As usual, a failed cast can turn the animal manhunter.
 • <b>Mind control</b> on a member of another faction is a hostile action: that faction loses goodwill with you (-30), its traders on the map leave (or attack, if you keep doing it), and its bestowing ceremonies are cancelled and the title denied. By default the favor that earned it is lost too, so the ceremony is not offered again (configurable).
 • <b>Resurrect</b> always causes <b>resurrection psychosis</b>, regardless of how fresh the corpse is.
-• Resurrection psychosis can no longer be cured by items such as healer mech serum. The only cure is <b>health swap</b>, which now also moves the psychosis to the second target.
+• Resurrection psychosis can no longer be cured by items such as healer mech serum. The only cure is <b>Health swap</b>, which now also moves the psychosis, and resurrection sickness, to the other target.
 • <b>Time reversal</b> (age reversal) can now be cast on animals. It de-ages them by the usual ten years, but never below one year old: an animal younger than ten becomes one year old.
-• <b>Craft psyring</b> can no longer be chosen as the psycast stored in a psyring.
+• <b>Craft psyring</b> can no longer be chosen as the psycast stored in a psyring, and neither can <b>resurrect</b>.
+• <b>Resurrect</b> can now be cast on the corpses of animals.
+• <b>Health swap</b> can now swap health between two animals of the same race, such as two squirrels (never an animal and a person).
 • <b>Craft psyring</b> now has a cooldown of a whole year (60 days).
 • <b>Resurrect</b> now has a cooldown of a whole year (60 days).
 • <b>Health swap</b> now has a cooldown of 6 days.
